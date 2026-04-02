@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-compatible" content="IE-edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Piedra, papel o tijera</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <header>
+        <h1>PIEDRA, PAPEL O TIJERA</h1>
+        </header>
+
+        <div class="result" id="result">Elige una opción</div>
+
+  <div class="choices">
+    <button onclick="play('piedra')">Piedra🪨</button>
+    <button onclick="play('papel')">Papel🧾</button>
+    <button onclick="play('tijera')">Tijera✂️</button>
+  </div>
+  
+  <div class="score" id="score">Jugador: 0     Computadora: 0</div>
+  
+  <!-- BOTÓN REINICIAR -->
+  <div class="reset">
+    <button onclick="resetGame()">reiniciar juego</button>
+  </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
